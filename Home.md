@@ -1,8 +1,8 @@
-Welcome to the mimi wiki!
-
-### Welcome to the mimi wiki!
+## Welcome to the mimi wiki!
 
 _mimikatz 2.1.1 (x64) built - Bypass Win 10 (v.1803)_
+
+### Howto
 
 1.  Install Visual Studio Community 2017 (it is free!):
 `Sviluppo di applicazioni desktop con C++ -> Supporto Windows XP per C++`
